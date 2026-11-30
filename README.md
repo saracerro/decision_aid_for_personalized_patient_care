@@ -26,5 +26,4 @@ DAPPC-LAB/
 │   ├── lab 3/             # ACO feature selection script matlab + classifier and results
 │   └── lab 4/             # Fuzzy Inference System design
 ├── data/
-│   └── dataset_weaning_final.xlsx   # ICU weaning dataset
 ```
