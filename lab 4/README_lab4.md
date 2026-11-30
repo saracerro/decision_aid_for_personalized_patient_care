@@ -1,4 +1,4 @@
-# Decision Aid for Personalized Patient Care — Clustering & Fuzzy Inference Pipeline
+# Decision Aid for Personalized Patient Care LAB 4 — Clustering & Fuzzy Inference Pipeline
 
 ## Overview
 This repository/module implements a data-driven clinical decision-aid workflow for mechanical ventilation **weaning** assessment in Intensive Care Unit (ICU) patients. The pipeline combines **unsupervised hierarchical clustering**, **prototype (centroid) extraction and denormalization**, **distributional/percentile analysis**, and **interpretable Fuzzy Rule-Based Systems (FRBS)** to identify clinically meaningful patient subgroups and support explainable weaning predictions.
